@@ -32,6 +32,7 @@ PATCHES=(
 	"${FILESDIR}/50-tablet-input.patch"
 	"${FILESDIR}/50-regions.patch"
 	"${FILESDIR}/50-en-keycodes.patch"
+	"${FILESDIR}/50-headless.patch"
 )
 
 COMMON_DEPEND="
